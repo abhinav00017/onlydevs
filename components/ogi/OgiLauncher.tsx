@@ -29,8 +29,8 @@ export const BUTTON_PLACE = "right-4 bottom-[calc(4.5rem+1px+env(safe-area-inset
 
 export function OgiLauncher() {
   const pathname = usePathname();
-  // Ogi steps aside on the call form and on the private admin page.
-  const onBook = pathname === "/book" || pathname === "/admin" || pathname.startsWith("/admin/");
+  // Ogi steps aside on the call form, the private admin page and the internal /team pages.
+  const onBook = pathname === "/book" || pathname === "/admin" || pathname.startsWith("/admin/") || pathname.startsWith("/team/");
   const [open, setOpen] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);

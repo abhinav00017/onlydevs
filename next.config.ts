@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
       { source: "/admin", headers: PRIVATE_HEADERS },
       { source: "/api/admin/:path*", headers: PRIVATE_HEADERS },
       { source: "/api/book", headers: PRIVATE_HEADERS },
+      // The internal team pages (sales notes): never indexed. Static, so no no-store.
+      { source: "/team/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
     ];
   },
   partialPrefetching: true,

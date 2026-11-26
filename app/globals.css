@@ -108,3 +108,34 @@ details > summary::-webkit-details-marker {
     transition-duration: 0.01ms !important;
   }
 }
+
+/*
+ * Print and PDF for the internal sales notes (/team/sales-notes): A4, white paper, no site chrome.
+ * Scoped with :has, so every other page prints as before. The page shows its own logo in print.
+ */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+  html:has(.sales-notes) {
+    scroll-behavior: auto;
+  }
+  body:has(.sales-notes) {
+    background: #fff;
+    font-size: 10.5pt;
+  }
+  body:has(.sales-notes) > header,
+  body:has(.sales-notes) > footer,
+  body:has(.sales-notes) [data-ogi],
+  body:has(.sales-notes) [data-bottom-bar] {
+    display: none !important;
+  }
+  .sales-notes a {
+    text-decoration: none;
+  }
+  .sales-notes h2,
+  .sales-notes h3 {
+    break-after: avoid;
+  }
+}
