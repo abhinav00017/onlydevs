@@ -96,6 +96,16 @@ export default function SalesNotesPage() {
           {NOTES_HEAD.privateNote}
         </p>
 
+        <p className="mt-5 print:hidden">
+          <a
+            href="/team/onlydevs-sales-notes.pdf"
+            download
+            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-brand px-5 text-sm font-semibold text-white hover:bg-brand/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          >
+            Download PDF
+          </a>
+        </p>
+
         <nav aria-label="On this page" className="mt-8 print:hidden">
           <ul className="flex flex-wrap gap-2">
             {SECTIONS.map((s) => (
