@@ -24,7 +24,7 @@ The onlydevs company website, for onlydevs.co.in. Personal project of Abhinav an
 - The CRM vertical is "Business CRM", never "tile showrooms".
 - WhatsApp is a minor detail (one reminder channel), never a headline.
 - Speak as "the founders" (plural). Never name one person as the founder.
-- The only contact shown is onlydevs2002@gmail.com. No phone number, no city.
+- The only contact shown is hello@onlydevs.co.in. No phone number, no city.
 - Pricing is "price on call": a one-time setup plus a small monthly fee, quoted after a free call.
 - The ticketing product has no brand name: "our ticketing platform". ShowSalsa is only its demo's name. List only features the demo really has.
 - Honest proof only: live demos and plain promises. No made-up logos, numbers, reviews or testimonials.

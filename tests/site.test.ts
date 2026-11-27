@@ -3,7 +3,7 @@ import { demoUrl, SITE, VERTICALS } from "@/lib/site";
 
 describe("site facts", () => {
   it("shows only the onlydevs email as contact", () => {
-    expect(SITE.email).toBe("onlydevs2002@gmail.com");
+    expect(SITE.email).toBe("hello@onlydevs.co.in");
   });
   it("lists the verticals with Business CRM, never tiles", () => {
     expect(VERTICALS.map((v) => v.name)).toContain("Business CRM");

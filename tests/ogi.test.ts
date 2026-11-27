@@ -261,7 +261,8 @@ describe("Lock 5: the reply check", () => {
   });
 
   it("blocks other emails, outside links, made-up numbers and timelines in numbers", () => {
-    expect(reasons("Write to hello@onlydevs.co.in")).toContain("email");
+    expect(reasons("Write to sales@onlydevs.co.in")).toContain("email");
+    expect(reasons("Write to hello@onlydevs.co.in")).not.toContain("email");
     expect(reasons("See https://example.com/pricing")).toContain("link");
     expect(reasons("We have 50+ clients.")).toContain("claim");
     expect(reasons("99% of owners love it.")).toContain("claim");

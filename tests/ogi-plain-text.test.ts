@@ -11,7 +11,7 @@ describe("Ogi replies become plain text", () => {
     ["## Services\nWe build websites.", "Services\nWe build websites."],
     ["- Website\n- CRM\n* Dashboards", "• Website\n• CRM\n• Dashboards"],
     ["See [our pricing](/pricing).", "See our pricing."],
-    ["Write to `onlydevs2002@gmail.com`.", "Write to onlydevs2002@gmail.com."],
+    ["Write to `hello@onlydevs.co.in`.", "Write to hello@onlydevs.co.in."],
     ["Line one\n\n\n\nLine two", "Line one\n\nLine two"],
   ])("%j", (input, expected) => {
     expect(toPlainText(input)).toBe(expected);

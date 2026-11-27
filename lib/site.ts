@@ -4,7 +4,7 @@ export const SITE = {
   domain: "onlydevs.co.in",
   url: "https://onlydevs.co.in",
   tagline: "Making business easy and stress-free.",
-  email: "onlydevs2002@gmail.com",
+  email: "hello@onlydevs.co.in",
   /** The demo hub. Moves to https://demos.onlydevs.co.in once its DNS is live. */
   demoBaseUrl: "https://od-demo-lyart.vercel.app",
 } as const;
