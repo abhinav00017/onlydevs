@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  ClientsFrame,
   EndFrame,
   FaqFrame,
   FixFrame,
@@ -26,6 +27,7 @@ export default function Home() {
   return (
     <>
       <HeroFrame />
+      <ClientsFrame />
       <ProofFrame />
       <PainFrame />
       <FixFrame />

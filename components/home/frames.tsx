@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FixScene } from "@/components/visuals";
-import { CTA, END, FAQ, FIX, HERO, HOW, KIT, PAIN, PRODUCTS, PROOF, WHO } from "@/lib/content";
+import { CLIENTS, CTA, END, FAQ, FIX, HERO, HOW, KIT, PAIN, PRODUCTS, PROOF, WHO } from "@/lib/content";
 import { SITE, demoUrl, getVertical } from "@/lib/site";
 import { BLEED_X, BookButton, ButtonLink, Container, ExternalLink, H2, LEAD, cx } from "@/components/site/ui";
 import { HeadlineTurns } from "@/components/hero/HeadlineTurns";
@@ -89,6 +90,40 @@ export function ProofFrame() {
               {p}
             </li>
           ))}
+        </ul>
+      </Container>
+    </section>
+  );
+}
+
+/* 2b. Real clients: logos, only The Community links out */
+export function ClientsFrame() {
+  return (
+    <section aria-labelledby="clients-title">
+      <Container className="py-12">
+        <h2 id="clients-title" className="text-center text-sm font-semibold tracking-wide text-muted uppercase">
+          {CLIENTS.title}
+        </h2>
+        <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-14 gap-y-8">
+          {CLIENTS.logos.map((logo) => {
+            const img = (
+              <span className="flex flex-col items-center gap-3">
+                <Image src={logo.src} alt="" width={logo.width} height={logo.height} className="h-14 w-auto sm:h-16" />
+                <span className="text-sm font-semibold text-ink">{logo.name}</span>
+              </span>
+            );
+            return (
+              <li key={logo.src}>
+                {"href" in logo ? (
+                  <ExternalLink href={logo.href} className="block opacity-90 transition-opacity hover:opacity-100">
+                    {img}
+                  </ExternalLink>
+                ) : (
+                  img
+                )}
+              </li>
+            );
+          })}
         </ul>
       </Container>
     </section>

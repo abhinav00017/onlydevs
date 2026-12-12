@@ -64,6 +64,14 @@ export const PROOF = {
   promises: ["You own your site and data.", "The people you talk to build it.", "We reply within one working day."],
 } as const;
 
+export const CLIENTS = {
+  title: "Businesses we've built for",
+  logos: [
+    { name: "The Community Cafe", src: "/clients/the-community.svg", width: 200, height: 190, href: "https://communitycafe.in" },
+    { name: "Ameya Enterprises", src: "/clients/ameya.svg", width: 219, height: 199 },
+  ],
+} as const;
+
 export const PAIN = {
   text: "Missed calls. Lost leads. Orders on scraps of paper. The same questions, all day long.",
 } as const;

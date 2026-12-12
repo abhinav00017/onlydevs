@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" role="img" aria-label="THE COMMUNITY Cafe">
+  <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The mark: three people at the corners, one in the middle, all joined. -->
+    <path d="M24 130 L100 28 L176 130" stroke-width="4.5"/>
+    <path d="M24 130 L100 108 L176 130" stroke-width="4.5"/>
+    <!-- CAFE, drawn as lines so it needs no font. -->
+    <g stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M26 165 H62 M138 165 H174"/>
+      <path d="M81.1 160.4 A6.5 6.5 0 1 0 81.1 169.6"/>
+      <path d="M87 172 L93 158 L99 172 M89.4 167 H96.6"/>
+      <path d="M106 172 V158 H114 M106 165 H112.5"/>
+      <path d="M129 158 H121 V172 H129 M121 165 H127.5"/>
+    </g>
+  </g>
+  <g fill="#000">
+    <circle cx="100" cy="28" r="9.5"/>
+    <circle cx="24" cy="130" r="9.5"/>
+    <circle cx="176" cy="130" r="9.5"/>
+    <circle cx="100" cy="108" r="9.5"/>
+  </g>
+</svg>
