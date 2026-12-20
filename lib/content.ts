@@ -68,7 +68,7 @@ export const CLIENTS = {
   title: "Businesses we've built for",
   logos: [
     { name: "The Community Cafe", src: "/clients/the-community.svg", width: 200, height: 190, href: "https://communitycafe.in" },
-    { name: "Ameya Enterprises", src: "/clients/ameya.svg", width: 219, height: 199 },
+    { name: "Ameya Enterprises", src: "/clients/ameya.svg", width: 219, height: 199, href: "https://ameya-enterprises.vercel.app" },
   ],
 } as const;
 

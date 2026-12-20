@@ -109,7 +109,14 @@ export function ClientsFrame() {
             const img = (
               <span className="flex flex-col items-center gap-3">
                 <Image src={logo.src} alt="" width={logo.width} height={logo.height} className="h-14 w-auto sm:h-16" />
-                <span className="text-sm font-semibold text-ink">{logo.name}</span>
+                <span className="text-sm font-semibold text-ink">
+                  {logo.name}
+                  {"href" in logo ? (
+                    <span aria-hidden className="ml-1 text-muted">
+                      ↗
+                    </span>
+                  ) : null}
+                </span>
               </span>
             );
             return (
